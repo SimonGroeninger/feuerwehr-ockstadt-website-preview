@@ -1,5 +1,5 @@
-# Apache-Konfiguration für die React-Single-Page-App (bitpalast / Plesk)
-# Wird von Vite unverändert nach dist/ kopiert und mit hochgeladen.
+# Apache configuration for the React single-page app (bitpalast / Plesk)
+# Copied unchanged to dist/ by Vite and uploaded along with it.
 
 DirectoryIndex index.html
 Options -Indexes
@@ -9,17 +9,17 @@ Options -Indexes
   RewriteBase /
 
   # ---------------------------------------------------------------
-  # 1) Weiterleitungen (301) von den alten Joomla-Adressen
-  #    Geprüft wird %{REQUEST_URI}, damit es auch funktioniert,
-  #    falls noch eine alte index.php auf dem Server liegt.
-  #    QSD entfernt alte Parameter wie ?start=5.
+  # 1) Redirects (301) from the old Joomla URLs
+  #    %{REQUEST_URI} is checked so that this also works
+  #    if an old index.php is still on the server.
+  #    QSD removes old parameters such as ?start=5.
   # ---------------------------------------------------------------
 
-  # Startseite (und die leere Seite „Termine“)
+  # Home page (and the empty "Termine" page)
   RewriteCond %{REQUEST_URI} ^/index\.php(/startseite|/termine)?/?$
   RewriteRule ^ / [R=301,L,QSD]
 
-  # Verein
+  # Verein (club)
   RewriteCond %{REQUEST_URI} ^/index\.php/verein/?$
   RewriteRule ^ /verein [R=301,L,QSD]
   RewriteCond %{REQUEST_URI} ^/index\.php/verein/wer-sind-wir/?$
@@ -27,17 +27,17 @@ Options -Indexes
   RewriteCond %{REQUEST_URI} ^/index\.php/verein/legende/?$
   RewriteRule ^ /verein/legende [R=301,L,QSD]
 
-  # Berichte: Übersicht (inkl. ?start=5 / ?start=10) und einzelne Berichte (Slugs sind unverändert)
+  # Berichte (reports): overview (incl. ?start=5 / ?start=10) and individual reports (slugs are unchanged)
   RewriteCond %{REQUEST_URI} ^/index\.php/berichte/?$
   RewriteRule ^ /berichte [R=301,L,QSD]
   RewriteCond %{REQUEST_URI} ^/index\.php/berichte/([a-z0-9-]+)/?$
   RewriteRule ^ /berichte/%1 [R=301,L,QSD]
 
-  # Mitglied werden
+  # Mitglied werden (become a member)
   RewriteCond %{REQUEST_URI} ^/index\.php/mitglied-werden/?$
   RewriteRule ^ /mitglied-werden [R=301,L,QSD]
 
-  # Impressum, Datenschutz, Kontakt (beide alten Menüvarianten)
+  # Impressum, Datenschutz, Kontakt (both old menu variants)
   RewriteCond %{REQUEST_URI} ^/index\.php/impressumm?/?$
   RewriteRule ^ /impressum [R=301,L,QSD]
   RewriteCond %{REQUEST_URI} ^/index\.php/impressumm?/datenschutzz?/?$
@@ -45,20 +45,20 @@ Options -Indexes
   RewriteCond %{REQUEST_URI} ^/index\.php/impressumm?/kontaktt?/?$
   RewriteRule ^ /kontakt [R=301,L,QSD]
 
-  # Alte Downloads
+  # Old downloads
   RewriteCond %{REQUEST_URI} ^/images/downloads/beitrittserklaerung\.pdf$
   RewriteRule ^ /downloads/mitgliedsantrag.pdf [R=301,L]
   RewriteCond %{REQUEST_URI} ^/images/downloads/datenschutzinformation\.pdf$
   RewriteRule ^ /downloads/datenschutzinformation.pdf [R=301,L]
 
-  # Alle übrigen alten Joomla-Adressen -> Startseite
+  # All other old Joomla URLs -> home page
   RewriteCond %{REQUEST_URI} ^/index\.php
   RewriteRule ^ / [R=301,L,QSD]
 
   # ---------------------------------------------------------------
-  # 2) SPA-Fallback: Vorhandene Dateien und Ordner direkt ausliefern,
-  #    alles andere an index.html (React Router übernimmt das Routing).
-  #    Fehlende Dateien unter /assets/ und /downloads/ liefern echtes 404.
+  # 2) SPA fallback: serve existing files and folders directly,
+  #    send everything else to index.html (React Router handles the routing).
+  #    Missing files under /assets/ and /downloads/ return a real 404.
   # ---------------------------------------------------------------
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
@@ -69,11 +69,11 @@ Options -Indexes
 </IfModule>
 
 <IfModule mod_headers.c>
-  # Dateien mit Hash im Namen (Vite-Build) dürfen lange gecacht werden
+  # Files with a hash in their name (Vite build) may be cached for a long time
   <FilesMatch "-[A-Za-z0-9_-]{8,}\.(js|css|png|jpe?g|webp|gif|svg|woff2?)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
-  # index.html immer neu laden, damit neue Versionen sofort sichtbar sind
+  # Always reload index.html so that new versions are visible immediately
   <FilesMatch "^index\.html$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
