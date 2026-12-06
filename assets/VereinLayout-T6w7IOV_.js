@@ -1,1 +1,0 @@
-import{t as e}from"./SectionLayout-BeEfqZLE.js";import{D as t}from"./index-JEOL5fHU.js";import{t as n}from"./jsx-runtime-DyZJNswf.js";var r=n();function i(){return(0,r.jsx)(e,{title:`Verein`,groups:[{title:`Verein`,links:t}]})}export{i as VereinLayout};

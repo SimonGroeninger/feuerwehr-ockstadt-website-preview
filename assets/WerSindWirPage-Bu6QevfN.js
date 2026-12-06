@@ -1,1 +1,0 @@
-import{f as e,n as t,p as n,r}from"./index-JEOL5fHU.js";import{t as i}from"./PageHeader-DdwmBogt.js";import{t as a}from"./jsx-runtime-DyZJNswf.js";var o=a();function s(){return t(`Wer sind wir`),(0,o.jsxs)(`div`,{className:`max-w-3xl`,children:[(0,o.jsx)(i,{eyebrow:`Verein`,title:`Wer sind wir`}),(0,o.jsx)(e,{children:(0,o.jsx)(n,{blocks:r(!0)})})]})}export{s as WerSindWirPage};
