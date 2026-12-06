@@ -1,4 +1,4 @@
-import{A as e,M as t,a as n,f as r,i,j as a,k as o,n as s,o as c,p as l}from"./index-BZ1cD1dt.js";import{t as u}from"./PageHeader-DdwmBogt.js";import{t as d}from"./SpamHinweis-B0DUV9jx.js";import{t as f}from"./PageContainer-DA63BOr5.js";import{t as p}from"./jsx-runtime-DyZJNswf.js";var m=[i(`Angaben gemäß § 5 TMG`),c(a`
+import{A as e,M as t,a as n,f as r,i,j as a,k as o,n as s,o as c,p as l}from"./index-JEOL5fHU.js";import{t as u}from"./PageHeader-DdwmBogt.js";import{t as d}from"./SpamHinweis-_KI5CgJ1.js";import{t as f}from"./PageContainer-DA63BOr5.js";import{t as p}from"./jsx-runtime-DyZJNswf.js";var m=[i(`Angaben gemäß § 5 TMG`),c(a`
     Freiwillige Feuerwehr Ockstadt e.V.${o()}
     Gartenstr. 1${o()}
     61169 Friedberg

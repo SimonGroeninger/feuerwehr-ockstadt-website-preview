@@ -1,4 +1,4 @@
-import{A as e,M as t,f as n,i as r,j as i,m as a,n as o,o as s,p as c,x as l}from"./index-BZ1cD1dt.js";import{t as u}from"./PageHeader-DdwmBogt.js";import{t as d}from"./PageContainer-DA63BOr5.js";import{t as f}from"./jsx-runtime-DyZJNswf.js";var p={lead:t`
+import{A as e,M as t,f as n,i as r,j as i,m as a,n as o,o as s,p as c,x as l}from"./index-JEOL5fHU.js";import{t as u}from"./PageHeader-DdwmBogt.js";import{t as d}from"./PageContainer-DA63BOr5.js";import{t as f}from"./jsx-runtime-DyZJNswf.js";var p={lead:t`
     Du möchtest gerne förderndes Mitglied bei der Freiwilligen Feuerwehr Ockstadt
     werden und so die vielfältige Arbeit unserer Feuerwehr unterstützen? Dann bist
     Du hier genau richtig.

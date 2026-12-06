@@ -1,4 +1,4 @@
-import{M as e,f as t,n,o as r,p as i}from"./index-BZ1cD1dt.js";import{t as a}from"./PageHeader-DdwmBogt.js";import{t as o}from"./jsx-runtime-DyZJNswf.js";var s=[r(e`
+import{M as e,f as t,n,o as r,p as i}from"./index-JEOL5fHU.js";import{t as a}from"./PageHeader-DdwmBogt.js";import{t as o}from"./jsx-runtime-DyZJNswf.js";var s=[r(e`
     Die Gründung der Freiwilligen Feuerwehr Ockstadt vollzieht sich in den letzten
     Apriltagen des Jahres 1933. Man trifft sich hierzu in der Wirtsstube des
     „Bayrischen Hofes“, der bisher Treffpunkt einiger Kameraden der Pflichtfeuerwehr

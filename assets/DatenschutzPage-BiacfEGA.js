@@ -1,4 +1,4 @@
-import{A as e,M as t,a as n,f as r,i,j as a,k as o,n as s,o as c,p as l}from"./index-BZ1cD1dt.js";import{t as u}from"./PageHeader-DdwmBogt.js";import{t as d}from"./PageContainer-DA63BOr5.js";import{t as f}from"./jsx-runtime-DyZJNswf.js";var p=[c(t`
+import{A as e,M as t,a as n,f as r,i,j as a,k as o,n as s,o as c,p as l}from"./index-JEOL5fHU.js";import{t as u}from"./PageHeader-DdwmBogt.js";import{t as d}from"./PageContainer-DA63BOr5.js";import{t as f}from"./jsx-runtime-DyZJNswf.js";var p=[c(t`
     Wir freuen uns sehr über Ihr Interesse an unserem Verein. Datenschutz hat einen
     besonders hohen Stellenwert für den Vorstand der Freiwilligen Feuerwehr Ockstadt
     e.V.. Eine Nutzung der Internetseiten der Freiwilligen Feuerwehr Ockstadt e.V.
