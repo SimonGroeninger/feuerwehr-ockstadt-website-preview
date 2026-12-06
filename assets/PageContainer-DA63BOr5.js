@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DyZJNswf.js";var t=e();function n({children:e}){return(0,t.jsx)(`div`,{className:`mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:py-14`,children:e})}export{n as t};
